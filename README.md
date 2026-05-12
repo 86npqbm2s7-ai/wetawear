@@ -1,4 +1,4 @@
-# MAKEA — Urban Luxury Streetwear
+# Wētā Wear — Urban Luxury Streetwear
 
 A premium streetwear e-commerce site built with TanStack Start, deployed on Netlify. The brand identity is inspired by Māori aesthetics and urban luxury fashion labels like Essentials and Corteiz.
 
