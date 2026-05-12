@@ -11,7 +11,7 @@ export interface ColorSwatch {
 export interface Product {
   id: number
   name: string
-  category: 'tracksuit' | 'hoodie' | 'set' | 'tee'
+  category: 'full tracksuit' | 'hoodie' | 'track pants'
   image: string
   images: string[]
   description: string
@@ -29,7 +29,7 @@ const products: Array<Product> = [
   {
     id: 1,
     name: 'Phantom Tracksuit',
-    category: 'tracksuit',
+    category: 'full tracksuit',
     image:
       'https://images.unsplash.com/photo-1556821840-3a63f15732ce?auto=format&fit=crop&w=800&q=80',
     images: [
@@ -44,11 +44,11 @@ const products: Array<Product> = [
     colors: ['Obsidian'],
     colorSwatches: [{ name: 'Obsidian', hex: '#1a1a1a' }],
     sizes: [
-      { label: 'XS', available: false },
+      { label: 'XS', available: true },
       { label: 'S', available: true },
       { label: 'M', available: true },
       { label: 'L', available: true },
-      { label: 'XL', available: false },
+      { label: 'XL', available: true },
     ],
     limited: true,
     tag: 'NEW DROP',
@@ -87,7 +87,7 @@ const products: Array<Product> = [
   {
     id: 3,
     name: 'Ghost Matching Set',
-    category: 'set',
+    category: 'full tracksuit',
     image:
       'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80',
     images: [
@@ -118,7 +118,7 @@ const products: Array<Product> = [
   {
     id: 4,
     name: 'Carbon Two-Piece',
-    category: 'tracksuit',
+    category: 'full tracksuit',
     image:
       'https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=80',
     images: [
@@ -173,7 +173,7 @@ const products: Array<Product> = [
   {
     id: 6,
     name: 'Dusk Lounge Set',
-    category: 'set',
+    category: 'full tracksuit',
     image:
       'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
     images: [
@@ -202,7 +202,7 @@ const products: Array<Product> = [
   {
     id: 7,
     name: 'Eclipse Tracksuit',
-    category: 'tracksuit',
+    category: 'full tracksuit',
     image:
       'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80',
     images: [
